@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>IHEA — Italian Hospital Equipment Agency</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'Inter', sans-serif; background: #ffffff; min-height: 100vh; display: flex; flex-direction: column; align-items: center; justify-content: center; position: relative; }
+.top-bar { position: fixed; top: 0; left: 0; right: 0; height: 4px; display: flex; }
+.top-bar span { flex: 1; }
+.container { text-align: center; padding: 40px 20px; position: relative; z-index: 1; }
+.logo-wrapper { margin-bottom: 4px; }
+.logo-wrapper img { height: 140px; width: auto; }
+.logo-sub { color: #D42027; font-size: 12px; font-weight: 500; letter-spacing: 3px; text-transform: uppercase; margin-bottom: 24px; }
+.divider { width: 60px; height: 3px; margin: 0 auto 40px; display: flex; gap: 0; }
+.divider span { flex: 1; }
+.choose-text { color: #999; font-size: 12px; font-weight: 500; letter-spacing: 4px; text-transform: uppercase; margin-bottom: 32px; }
+.languages { display: flex; gap: 16px; justify-content: center; flex-wrap: wrap; }
+.lang-option { display: flex; flex-direction: column; align-items: center; gap: 14px; text-decoration: none; padding: 32px 36px; border-radius: 16px; border: 1px solid rgba(26,31,46,0.15); background: #1A1F2E; transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1); cursor: pointer; width: 170px; position: relative; }
+.lang-option:hover { border-color: #D42027; transform: translateY(-4px); box-shadow: 0 20px 60px rgba(26,31,46,0.15), 0 0 0 1px rgba(212,32,39,0.3); }
+.lang-flag { width: 56px; height: 38px; border-radius: 6px; object-fit: cover; box-shadow: 0 2px 12px rgba(0,0,0,0.2); }
+.lang-name { font-family: 'Playfair Display', Georgia, serif; color: #fff; font-size: 18px; font-weight: 500; }
+.lang-sub { color: #ffffff; font-size: 10px; font-weight: 400; letter-spacing: 1.5px; text-transform: uppercase; }
+.bottom-section { position: fixed; bottom: 0; left: 0; right: 0; text-align: center; padding-bottom: 24px; padding-top: 40px; }
+.bottom-nav { display: flex; justify-content: center; gap: 40px; margin-bottom: 8px; }
+.contact-col { display: flex; flex-direction: column; align-items: center; gap: 6px; }
+.contact-col a { color: #1A1F2E; font-size: 12px; text-decoration: none; letter-spacing: 1px; font-weight: 500; }
+.contact-col a:hover { color: #D42027; }
+.mini-flag { display: flex; gap: 0; width: 36px; height: 6px; border-radius: 1px; overflow: hidden; }
+.mini-flag span { flex: 1; }
+.g { background: #009246; }
+.w { background: #ffffff; }
+.r { background: #D42027; }
+.eg-r { background: #CE1126; }
+.eg-w { background: #ffffff; }
+.eg-b { background: #000000; }
+.side-accent { position: fixed; left: 0; top: 50%; transform: translateY(-50%); width: 3px; height: 120px; display: flex; flex-direction: column; }
+.side-accent span { flex: 1; }
+.side-accent-r { position: fixed; right: 0; top: 50%; transform: translateY(-50%); width: 3px; height: 120px; display: flex; flex-direction: column; }
+.side-accent-r span { flex: 1; }
+@media (max-width: 700px) {
+  .languages { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+  .lang-option { padding: 24px 20px; min-width: unset; }
+  .lang-flag { width: 44px; height: 30px; }
+  .lang-name { font-size: 16px; }
+  .logo-wrapper img { height: 100px; }
+  .side-accent, .side-accent-r { display: none; }
+}
+.lang-option[href*="/ar/"] .lang-sub { font-size: 13px; letter-spacing: 0.5px; }
+.lang-option[href*="/ar/"] .lang-name { font-size: 20px; }
+</style>
+</head>
+<body>
+<div class="top-bar">
+  <span class="g"></span><span class="w"></span><span class="r"></span>
+</div>
+<div class="side-accent">
+  <span class="g"></span><span class="w"></span><span class="r"></span>
+</div>
+<div class="side-accent-r">
+  <span class="g"></span><span class="w"></span><span class="r"></span>
+</div>
+<div class="container">
+  <div class="logo-wrapper">
+    <img src="./wp-content/uploads/2026/05/cropped-Screenshot-2026-05-01-014542-scaled-1.png" alt="IHEA — Italian Hospital Equipment Agency">
+  </div>
+  <div class="logo-sub">Made in Italy</div>
+  <div class="divider"><span class="g"></span><span class="w"></span><span class="r"></span></div>
+  <div class="choose-text">Select your language</div>
+  <div class="languages">
+   <a href="./it/casa/index.html" class="lang-option">
+      <img src="./wp-content/uploads/2026/05/Screenshot-2026-05-06-122711.png" alt="Italiano" class="lang-flag">
+      <span class="lang-name">Italiano</span>
+      <span class="lang-sub">Entra nel sito</span>
+    </a>
+    <a href="./fr/accueil/index.html" class="lang-option">
+      <img src="./wp-content/uploads/2026/05/Screenshot-2026-05-06-122728.png" alt="Français" class="lang-flag">
+      <span class="lang-name">Français</span>
+      <span class="lang-sub">Accéder au site</span>
+    </a>
+    <a href="./en/home/index.html" class="lang-option">
+      <img src="./wp-content/uploads/2026/05/Screenshot-2026-05-01-202758-scaled.png" alt="English" class="lang-flag">
+      <span class="lang-name">English</span>
+      <span class="lang-sub">Enter site</span>
+    </a>
+    <a href="./ar/الرئيسية/index.html" class="lang-option">
+      <img src="./wp-content/uploads/2026/05/Screenshot-2026-05-01-202748.png" alt="العربية" class="lang-flag">
+      <span class="lang-name">العربية</span>
+      <span class="lang-sub">دخول الموقع</span>
+    </a>
+  </div>
+</div>
+<div class="bottom-section">
+  <div class="bottom-nav">
+    <div class="contact-col">
+      <a href="mailto:info@ihea.it">info@ihea.it</a>
+      <span class="mini-flag"><span class="g"></span><span class="w"></span><span class="r"></span></span>
+    </div>
+    <div class="contact-col">
+      <a href="mailto:egypt@ihea.it">egypt@ihea.it</a>
+      <span class="mini-flag"><span class="eg-r"></span><span class="eg-w"></span><span class="eg-b"></span></span>
+    </div>
+  </div>
+</div>
+</body>
+</html>
